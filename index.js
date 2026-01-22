@@ -7,7 +7,9 @@ const allowList = []
 module.exports = function (config, stuff) {
   stuff.logger.info('Configuring verdaccio-static-token');
 
-  (config || []).forEach(_ => { allowList.push(_.token || _) })
+  // Normalize config to an array to handle Verdaccio 6+ behavior
+  const tokens = Array.isArray(config) ? config : (config ? [config] : []);
+  tokens.forEach(_ => { allowList.push(_.token || _) })
 
   return {
     authenticate: function (user, password, callback) {
@@ -26,7 +28,7 @@ module.exports = function (config, stuff) {
       // RFC6750 says Bearer must be case sensitive
       const accessTokens = new Map((config || [])
         .map(_ => `Bearer ${_.token}`)
-        .map((authHeader, i) => [authHeader, config[i]]))
+        .map((authHeader, i) => [authHeader, tokens[i]]))
 
       const verdaccioSecret = storageInstance.config.secret
 
