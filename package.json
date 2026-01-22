@@ -1,6 +1,6 @@
 {
   "name": "verdaccio-static-token",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Quick and dirty plugin for Verdaccio npm registry to use auth tokens, without run the token command",
   "main": "index.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Eomm/verdaccio-static-token.git"
+    "url": "git+https://github.com/VoodooTeam/verdaccio-static-token.git"
   },
   "keywords": [
     "verdaccio",
@@ -17,12 +17,12 @@
     "verdaccio-plugin",
     "token"
   ],
-  "author": "Manuel Spigolon <behemoth89@gmail.com> (https://github.com/Eomm)",
+  "author": "Voodoo Gaming https://www.voodoo.io",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Eomm/verdaccio-static-token/issues"
+    "url": "https://github.com/VoodooTeam/verdaccio-static-token/issues"
   },
-  "homepage": "https://github.com/Eomm/verdaccio-static-token#readme",
+  "homepage": "https://github.com/VoodooTeam/verdaccio-static-token#readme",
   "dependencies": {},
   "devDependencies": {
     "standard": "^12.0.1",
