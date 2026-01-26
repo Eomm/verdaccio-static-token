@@ -26,7 +26,7 @@ module.exports = function (config, stuff) {
       console.log('middy register_middlewares')
 
       // RFC6750 says Bearer must be case sensitive
-      const accessTokens = new Map((config || [])
+      const accessTokens = new Map(tokens
         .map(_ => `Bearer ${_.token}`)
         .map((authHeader, i) => [authHeader, tokens[i]]))
 
